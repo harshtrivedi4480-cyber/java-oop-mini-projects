@@ -72,6 +72,8 @@ java ATMSimulation
 | Arrays of Objects | Student Management |
 | Conditional Logic | ATM, Library, Student |
 
----
+
+Your site is live at https://harshtrivedi4480-cyber.github.io/java-oop-mini-projects/
+
 
 > Made with ☕ Java — Strengthening OOP fundamentals one project at a time.
